@@ -27,16 +27,17 @@ src/
   Imagen.*, Imagenes.*         # carga de texturas y sprites
 ```
 
-## Cómo compilarlo
+## Cómo jugarlo
 
-Se necesita SFML 2.5.1.
+**En Windows, sin instalar nada:** descargar el `.zip` de la sección **Releases**, descomprimirlo y abrir `Sokoban.exe`.
 
-**Linux / MinGW:**
+**Desde el código** (se necesita SFML 2.5.1):
+
 ```bash
 g++ -std=c++17 src/*.cpp -lsfml-graphics -lsfml-window -lsfml-system -o sokoban
 ./sokoban
 ```
 
-**Visual Studio:** crear un proyecto de consola, agregar los archivos de `src/` y configurar SFML (incluir `SFML/include`, enlazar `sfml-graphics`, `sfml-window` y `sfml-system`).
+En **Visual Studio** hay que crear un proyecto de consola, agregar los archivos de `src/` y configurar SFML: incluir `SFML/include` y enlazar `sfml-graphics`, `sfml-window` y `sfml-system`.
 
-El juego busca sus imágenes en la carpeta `ImgSokoban/`, junto al ejecutable. Las imágenes originales del proyecto universitario no se incluyen en este repositorio porque eran de terceros.
+El juego busca sus imágenes en la carpeta `ImgSokoban/`, junto al ejecutable. Esa carpeta viene en el `.zip` del release, pero no está en el repositorio porque tiene imágenes de terceros.
